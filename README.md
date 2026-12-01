@@ -12,7 +12,7 @@ Currently (November 23 2026) EnvLinux is still just a concept.
 ### Format Breakdown
 * **`M` (Month):** The calendar month of the release (`1`–`12`).
 * **`R` (Release):** The sequential release number within that month (starts at `1`).
-* **`Y` (Project Year):** How many years since the project launched in 2024 (rounded down).
+* **`Y` (Project Year):** How many years since the project launched (rounded down).
 
 *Example:* `12.1-2` is the **1st** release in **December** during **Project Year 2**.
 
